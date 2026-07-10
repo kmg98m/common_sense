@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="사회생활과 독립생활을 처음 시작한 사람들을 위한 생활, 직장, 금융, 행정, 예절 기본 상식 가이드">
+  <title>아무도 알려주지 않는 생활·직장 기본 상식 가이드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="logo" href="#top" aria-label="홈으로 이동">
+        <span class="logo-mark">기본</span>
+        <span>상식 가이드</span>
+      </a>
+      <div class="nav-links">
+        <a href="#search">검색</a>
+        <a href="#categories">카테고리</a>
+        <a href="#checklist">체크리스트</a>
+        <a href="#about">소개</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">학교에서도, 회사에서도 자세히 알려주지 않았던 것들</p>
+        <h1>아무도 알려주지 않는 생활·직장 기본 상식 가이드</h1>
+        <p class="hero-text">
+          처음이라 모르는 것은 당연합니다. 이곳은 사회생활과 독립생활을 시작한 사람이
+          실수하기 전에 알아두면 좋은 기본 상식을 부담 없이 확인하는 정보 공간입니다.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#search">궁금한 상황 검색하기</a>
+          <a class="button secondary" href="#cards">추천 상식 보기</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="이 사이트에서 다루는 내용">
+        <div class="panel-item">
+          <strong>직장생활</strong>
+          <span>지각, 연차, 회식, 보고 예절</span>
+        </div>
+        <div class="panel-item">
+          <strong>독립생활</strong>
+          <span>세탁, 택배, 월세, 전입신고</span>
+        </div>
+        <div class="panel-item">
+          <strong>사회 예절</strong>
+          <span>경조사, 부고 답장, 인간관계</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="search" class="section search-section" aria-labelledby="search-title">
+      <div class="section-heading">
+        <p class="eyebrow">상황별 상식 검색</p>
+        <h2 id="search-title">지금 궁금한 단어나 상황을 입력해보세요</h2>
+        <p>예: 회사 지각, 축의금, 연차, 주민등록등본, 세탁, 부고 연락</p>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="궁금한 상황을 입력하세요" autocomplete="off">
+        <button id="clearSearch" class="icon-button" type="button" aria-label="검색어 지우기">×</button>
+      </div>
+      <div id="searchMeta" class="result-meta" aria-live="polite"></div>
+      <div id="searchResults" class="card-grid"></div>
+    </section>
+
+    <section class="section two-column">
+      <article class="today-card" aria-labelledby="today-title">
+        <p class="eyebrow">오늘의 상식</p>
+        <div id="todayTip"></div>
+      </article>
+      <article class="soft-card">
+        <p class="eyebrow">처음이라면</p>
+        <h2>몰랐던 것을 발견하는 것도 좋은 시작입니다</h2>
+        <p>
+          이 사이트는 누군가를 평가하기 위한 곳이 아닙니다. 생활 속에서 자주 마주치지만
+          정확히 배우기 어려웠던 내용을 짧고 구체적으로 정리합니다.
+        </p>
+      </article>
+    </section>
+
+    <section id="categories" class="section" aria-labelledby="category-title">
+      <div class="section-heading">
+        <p class="eyebrow">카테고리별 상식 보기</p>
+        <h2 id="category-title">필요한 분야부터 천천히 둘러보세요</h2>
+      </div>
+      <div id="categoryMenu" class="category-menu"></div>
+    </section>
+
+    <section id="cards" class="section" aria-labelledby="cards-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow">이런 것도 알아야 하나요?</p>
+          <h2 id="cards-title">알아두면 마음이 편해지는 추천 상식</h2>
+        </div>
+        <label class="select-label">
+          <span>보기</span>
+          <select id="categoryFilter" aria-label="카테고리 필터"></select>
+        </label>
+      </div>
+      <div id="contentCards" class="card-grid"></div>
+    </section>
+
+    <section id="checklist" class="section checklist-section" aria-labelledby="checklist-title">
+      <div class="section-heading">
+        <p class="eyebrow">사회초년생 필수 체크리스트</p>
+        <h2 id="checklist-title">나는 얼마나 알고 있을까?</h2>
+        <p>모르는 항목이 있어도 괜찮습니다. 결과에서 먼저 보면 좋은 분야를 안내해드립니다.</p>
+      </div>
+      <div id="checklistItems" class="checklist"></div>
+      <div id="checklistResult" class="checklist-result" aria-live="polite"></div>
+    </section>
+
+    <section id="about" class="section info-section" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">사이트 소개</p>
+        <h2 id="about-title">상식은 태어날 때부터 아는 것이 아닙니다</h2>
+      </div>
+      <div class="info-grid">
+        <article>
+          <h3>왜 만들었나요?</h3>
+          <p>
+            많은 사람은 회사 예절, 행정 서류, 금융 용어, 경조사 답장처럼 실제 생활에 꼭 필요한
+            정보를 제대로 배울 기회가 많지 않습니다. 모르는 것을 물어보기 민망하거나,
+            무엇을 검색해야 할지 몰라 넘어가는 경우도 있습니다.
+          </p>
+          <p>
+            이 가이드는 그런 부담을 줄이기 위해 만들어졌습니다. 누구나 편하게 확인하고,
+            필요한 순간에 바로 사용할 수 있는 문장과 행동 기준을 제공합니다.
+          </p>
+        </article>
+        <article id="how-to">
+          <h3>이용 방법</h3>
+          <p>
+            궁금한 단어가 있다면 검색창에 입력하세요. 아직 무엇을 모르는지 모르겠다면
+            카테고리나 추천 카드를 둘러보면 됩니다. 체크리스트를 통해 먼저 확인하면 좋은
+            분야도 찾을 수 있습니다.
+          </p>
+        </article>
+        <article>
+          <h3>자주 묻는 질문</h3>
+          <details>
+            <summary>이 정보가 모든 상황에 항상 맞나요?</summary>
+            <p>회사 문화, 지역, 관계에 따라 다를 수 있습니다. 이 사이트는 초보자가 큰 실수를 피할 수 있는 일반적인 기준을 제공합니다.</p>
+          </details>
+          <details>
+            <summary>콘텐츠를 계속 추가할 수 있나요?</summary>
+            <p>네. script.js의 상식 데이터 배열에 새 항목을 추가하면 검색, 카테고리, 추천 목록에 자동으로 반영됩니다.</p>
+          </details>
+          <details>
+            <summary>전문 법률·의료 상담을 대신하나요?</summary>
+            <p>아닙니다. 법률, 세금, 의료처럼 중요한 판단이 필요한 문제는 전문가나 공식 기관의 안내를 함께 확인해야 합니다.</p>
+          </details>
+        </article>
+        <article>
+          <h3>개인정보처리방침</h3>
+          <p>
+            현재 버전은 서버와 데이터베이스를 사용하지 않는 정적 웹사이트입니다.
+            검색어, 체크리스트 선택 내용, 방문 기록을 별도로 저장하거나 전송하지 않습니다.
+          </p>
+        </article>
+        <article>
+          <h3>문의 안내</h3>
+          <p>
+            콘텐츠 제안, 오류 신고, 협업 문의는 운영자가 지정한 이메일 또는 문의 채널을 통해 받을 수 있습니다.
+            배포 전 실제 연락처를 이 영역에 연결해 주세요.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="상세 닫기">×</button>
+      <p id="modalCategory" class="tag"></p>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody" class="modal-body"></div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 기본 상식 가이드. 누구나 편하게 배울 수 있는 실생활 정보 공간입니다.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
